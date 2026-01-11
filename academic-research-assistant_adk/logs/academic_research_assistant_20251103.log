@@ -1,0 +1,5 @@
+2025-11-03 23:29:28,294 - INFO - Starting search for: reinforcement learning for software testing, year from: 2019
+2025-11-03 23:29:28,294 - INFO - Attempting primary Scrapy-based search
+2025-11-03 23:29:28,433 - INFO - Spider initialized with URL: https://scholar.google.com/scholar?q=reinforcement+learning+for+software+testing&hl=en&as_ylo=2019
+2025-11-03 23:29:30,891 - INFO - Using results from primary Scrapy search
+2025-11-03 23:29:30,891 - INFO - Search completed successfully, found 10 papers

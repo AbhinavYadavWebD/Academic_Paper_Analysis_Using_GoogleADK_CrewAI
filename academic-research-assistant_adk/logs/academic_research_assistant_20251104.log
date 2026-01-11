@@ -1,0 +1,5 @@
+2025-11-04 13:22:42,242 - INFO - Starting search for: reinforcement learning for robotics, year from: 2019
+2025-11-04 13:22:42,242 - INFO - Attempting primary Scrapy-based search
+2025-11-04 13:22:42,394 - INFO - Spider initialized with URL: https://scholar.google.com/scholar?q=reinforcement+learning+for+robotics&hl=en&as_ylo=2019
+2025-11-04 13:22:45,445 - INFO - Using results from primary Scrapy search
+2025-11-04 13:22:45,445 - INFO - Search completed successfully, found 10 papers
